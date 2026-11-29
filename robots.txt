@@ -1,5 +1,7 @@
-# „Благодаря“ е само за записалите се — не е нужно да излиза в търсенето.
+# Всичко може да се обхожда. „Благодаря“ не излиза в търсенето заради
+# <meta name="robots" content="noindex"> в самата страница — не я забраняваме
+# тук, иначе Google няма да види тази бележка.
 User-agent: *
-Disallow: /kurs/blagodarya/
+Allow: /
 
 Sitemap: https://browssimona.bg/sitemap.xml
