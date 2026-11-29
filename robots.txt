@@ -1,0 +1,5 @@
+# „Благодаря“ е само за записалите се — не е нужно да излиза в търсенето.
+User-agent: *
+Disallow: /kurs/blagodarya/
+
+Sitemap: https://browssimona.bg/sitemap.xml
